@@ -4,7 +4,7 @@ An earlier **Next.js + Prisma** implementation of a restaurant/café point-of-sa
 
 > **Version note:** This public `master` branch contains the Next.js implementation. It is **not** the newer Laravel + React / Inertia rewrite. The code and setup below describe only what is published in this repository.
 
-**[View project showcase](https://portfolio-naja-andika.vercel.app/#projects)**
+**[View project showcase](https://www.najaandika.my.id/projects/food-pos/)**
 
 ## Scope
 
@@ -79,4 +79,4 @@ tests/         # Vitest suites
 
 **Development note:** The seed data contains example accounts intended for local testing only. Do not deploy demo credentials or example secrets to a production environment.
 
-**Developer portfolio:** https://portfolio-naja-andika.vercel.app/
+**Developer portfolio:** https://www.najaandika.my.id/
